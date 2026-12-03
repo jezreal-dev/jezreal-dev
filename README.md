@@ -1,88 +1,104 @@
-<!-- ==================== HEADER BANNER ==================== -->
+# Jezreal Momoh
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=15,23,42,13,148,136,0,173,181&height=200&section=header&text=Jezreal%20Momoh&fontSize=42&fontColor=ffffff&fontAlignY=32" alt="Jezreal Momoh Banner" />
-</p>
+**Software Engineer | Backend AI Systems, LLM Integration & Multi-Agent Systems | Go & Python**
 
-<!-- ==================== TYPING SUBTITLE ==================== -->
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)](https://www.langchain.com/langgraph)
+[![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-6B4EFF?style=flat-square)](https://modelcontextprotocol.io/)
 
-<p align="center">
-  <a href="https://github.com/jezreal-dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=900&height=50&lines=AI+Systems+Engineer+%26+Multi-Agent+Architect;Go+Systems+%7C+Python+AI%2FML+Infrastructure;Local+LLM+Routing+%26+vLLM+Inference;Backend+AI+@+FlyRank+%7C+Tech+Lead+@+Builders+Collective" alt="Typing SVG" />
-  </a>
-</p>
+I’m a software engineer with a B.Sc. in Computer Science and practical experience building backend applications, REST APIs, and AI-powered systems. I’m interested in AI Engineering internships where I can contribute strong backend fundamentals while continuing to build with LLMs, agents, retrieval, and tool integrations.
 
----
+## Current Focus
 
-### Executive Summary
+- Building backend services with Go and Python.
+- Exploring LLM integration, retrieval-grounded workflows, and agent orchestration.
+- Improving API validation, automated testing, and reliability in practical projects.
 
-I am an **AI Systems Engineer and Multi-Agent Architect** operating at the intersection of high-concurrency **Go** server components and **Python** AI/ML infrastructure. Currently architecting production backend components, structured-output pipelines, and optimized LLM routing workflows as a Backend AI Engineer Intern at **FlyRank AI** and Technical Lead at **Builders Collective Africa**.
+## Featured Projects
 
-My methodology is backed by a B.Sc. in Computer Science from Ambrose Alli University, deep application training through the Learn2Earn NG Fellowship, and completion of the 19-module Universal AI curriculum developed by **MIT Open Learning**. I combine low-level systems engineering with modern AI routing paradigms and agile delivery methodologies, holding certified credentials in **Scrum Fundamentals (SFC™)** and **Kanban Essentials (KEC™)**.
+### [GemmaRoute](https://github.com/jezreal-dev/gemmaroute) — FlyRank AI “Your 10x Solution” capstone
 
----
+An AI-routing prototype with caching, prompt classification, local and cloud model routing, quality checks, API authentication, SQLite persistence, and telemetry. This is my accepted **“Your 10x Solution” FlyRank Backend AI Engineering capstone**.
 
-### Featured Core Systems & Architectures
+**Stack:** Python, FastAPI, LangGraph, SQLite, Ollama, Gemma, Fireworks AI, Docker, pytest.  
+[Frontend repository](https://github.com/jezreal-dev/gemmaroute-frontend) · [Frontend demo](https://gemmaroute.vercel.app)
 
-#### 1. AI Infrastructure & Multi-Agent Platforms
+The associated frontend repository also documents a separate AMD Developer Hackathon submission by Team Gemma Labs.
 
-**Themis: Autonomous AI Legal Risk Platform**  
-* **Core Stack:** Python, LangGraph, vLLM, AMD Radeon PRO W7900D (ROCm 7.2.1)  
-* **Architecture:** Multi-agent evaluation engine utilizing vLLM speculative decoding with a 1.5B draft model to run high-throughput compliance audits on structured documents. Implemented parallel LangGraph agents to decouple code parsing and static rule checking before running a unified state reduction.  
-* **Repository:** [jezreal-dev/themis](https://github.com/jezreal-dev/themis)
+### [Social Media Studio](https://github.com/jezreal-dev/flyrank-capstone-social-studio) — Separate FlyRank AI capstone
 
-**GemmaRoute: Hardware-Aware LLM Router Engine**  
-* **Core Stack:** Python, FastAPI, Docker, AMD ROCm, Fireworks AI  
-* **Architecture:** Open-source, high-performance LLM orchestration engine designed to optimize inference costs and latency. Built as an intelligent dispatching layer for multi-agent systems, classifying query complexity to route routine requests to local hardware and escalating to cloud models only when required.  
-* **Repository:** [jezreal-dev/gemmaroute](https://github.com/jezreal-dev/gemmaroute) | [Frontend Dashboard](https://github.com/jezreal-dev/gemmaroute-frontend)
+A separate FlyRank AI capstone service for ingesting blog content, generating platform-specific variants, validating channel constraints, approving content through a review state machine, scheduling publication, and dispatching through publisher adapters.
 
-**SupportShield AI: Zero-Trust Enterprise Support Middleware**  
-* **Core Stack:** Python, Next.js, FastAPI, Vercel Serverless, Fireworks AI (DeepSeek)  
-* **Architecture:** A customer support assistant built for secure IT troubleshooting. Features a dual-pass processing framework called "L2E-Shield" that intercepts user payloads, redacts PII data locally via automated scrubbers, and runs an intent routing loop to block prompt injection attempts before generation.  
-* **Repository:** [jezreal-dev/supportshield-ai](https://github.com/jezreal-dev/supportshield-ai)
+**Stack:** Python, FastAPI, SQLite, Pydantic, pytest.
 
----
+### [Themis](https://github.com/jezreal-dev/themis) — Team Alchemy AMD AI DevMaster hackathon project
 
-#### 2. High-Impact Full-Stack Systems & Foundations
+A Team Alchemy hackathon submission for automated code review and security analysis. My documented contributions include GitHub pull-request integration, frontend behavior, and architecture documentation. This was a team project, not a solo build.
 
-**EduPilot: AI-Powered Lesson Planning Engine [1st Place Hackathon Winner]**  
-* **Core Stack:** TypeScript, Next.js, Docker, PostgreSQL, GitHub Actions  
-* **Architecture:** Full-stack copilot that automatically processes raw curriculum standards into structured lesson blocks, solving administrative infrastructure pain points observed during national educational service. Engineered a complete CI/CD pipeline with automated testing.  
-* **Repository:** [jezreal-dev/edupilot](https://github.com/jezreal-dev/edupilot)
+**Stack:** Python, LangGraph, FastAPI, vLLM, Qdrant, Semgrep, Bandit.
 
-**CleanPadi: Inclusive Civic Waste Management Engine [1st Place Hackathon Winner]**  
-* **Core Stack:** TypeScript, HTML/CSS, Vanilla JavaScript, WhatsApp API, USSD Gateway  
-* **Architecture:** Multi-interface community waste management platform built for Kwara State that integrates formal municipal waste systems with informal local collectors. Includes a functional client-side JavaScript state-machine to accurately simulate localized cellular USSD menu structures (*347*7723#).  
-* **Repository:** [jezreal-dev/CleanPadi](https://github.com/jezreal-dev/CleanPadi)
+### [Autonomous SRE Incident Triage](https://github.com/jezreal-dev/google-ai-agents-intensive) — Course capstone
 
-**ropa-sci: Cyber-Neon Multiplayer TUI Platform**  
-* **Core Stack:** Go (Golang), WebSockets, Bubble Tea, Lipgloss, P2P Networking  
-* **Architecture:** Concurrent CLI gaming server featuring an interactive terminal user interface. Designed a predictive game-theory AI engine and a thread-safe custom WebSocket persistence layer utilizing RWMutex locks to prevent data races during real-time multi-user states.  
-* **Repository:** [jezreal-dev/ropa-sci](https://github.com/jezreal-dev/ropa-sci)
+A course capstone that coordinates specialist agents for incident triage, runbook correlation, root-cause analysis, and notification formatting, with a human-review gate and MCP client integrations.
 
----
+**Stack:** Python, Google ADK, MCP, pytest.
 
-### Technical Capabilities & Engineering Stack
+### [CrediFair AI](https://github.com/jezreal-dev/credifair.ai) — Risk-assessment prototype
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js%2016-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+A prototype for exploring financial-risk assessment, with a Python API and modeling pipeline. It has been tested using test data; it has **not** been validated against real-world merchant data.
 
----
+**Stack:** Python, FastAPI, XGBoost, MAPIE, pytest.
 
-#### Engineering Competencies Matrix
+### [ASCII Art Web Generator](https://github.com/jezreal-dev/ascii-art-web-generator) — Go backend project
 
-| Domain | Primary Focus & Verified Codebase Stack |
-| :--- | :--- |
-| **Languages & Runtimes** | **Go (Golang)** [High-concurrency systems, standard library text tokenizers, pointer validation] • **Python** [AI/ML pipeline modeling, FastAPI, data serialization layers] • **TypeScript** [Next.js App Router, type-safe web dashboards] |
-| **AI Systems Engineering** | Local LLM optimization, vLLM speculative decoding, multi-agent graph topologies, semantic model routing, and vector-backed RAG pipelines. |
-| **Distributed Systems & Cloud** | Event-driven backend architectures, stream processing, P2P WebSockets, Docker containerization, and serverless Vercel/Render deployments. |
-| **Operations & Quality** | OWASP security evaluation benchmarks, custom PII parsing filters, and Agile software delivery backed by certified **Scrum (SFC™)** and **Kanban (KEC™)** frameworks. |
+A Go web application and JSON API that converts text into monospaced ASCII banner art, with input validation, automated tests, Docker support, and CI.
+
+**Stack:** Go, Docker, GitHub Actions.
+
+## Experience
+
+### Builders Collective Africa — Technical Lead
+**August 2026–Present**
+
+Maintain and improve the organisation’s website, fix bugs, coordinate website updates, support webinar registration and onboarding, and contribute to technical preparation for community programmes.
+
+### FlyRank AI — Backend AI Engineer Intern
+**July–November 2026 · Completed**
+
+Completed a five-month internship involving:
+
+- A decoupled FastAPI REST API with routing, service, and repository layers.
+- Pydantic validation and automated testing.
+- A Python scraping pipeline with input validation, retries, caching, duplicate detection, and change detection.
+- A source-grounded Study Coach with an MCP server connecting AI workflows to read-only local data and tools.
+- 35 practical assignments across the AI Fluency and Backend AI Engineering tracks, with more than 200 documented programme hours.
+- The accepted “Your 10x Solution” GemmaRoute capstone.
+
+[FlyRank Backend AI Engineering assignments](https://github.com/jezreal-dev/flyrank-backend-ai-engineering)
+
+### Learn2Earn NG — AI Engineering Fellow
+**February 2026–Present**
+
+Work on Go and Python projects; take part in code reviews, technical audits, debugging, edge-case testing, backend development, team coordination, and Scrum facilitation.
+
+## Technical Skills
+
+- **Programming:** Go, Python
+- **Backend and data:** FastAPI, REST API design, Pydantic, PostgreSQL, MySQL, SQLite
+- **AI engineering:** LLM integration, RAG, LangGraph, MCP, AI agents, multi-agent workflows, prompt and task design, retrieval and grounding
+- **Tools and practices:** Git, Docker, CI/CD, pytest, automated testing, debugging, data validation, code review, Semgrep, Bandit, Scrum, Kanban
+
+## Education and Recognition
+
+- **B.Sc. Computer Science** — Ambrose Alli University, 2018–2024
+- **MIT Open Learning Universal AI Curriculum through 3MTT** — 19 modules completed, May–August 2026
+- **TS Academy** — AI & Automation, November 2026
+- **First Place Winner** — 3MTT × MIT Open Learning Universal AI Innovation Challenge
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/jezreal-momoh/)
+- [GitHub](https://github.com/jezreal-dev)
+- [Email](mailto:jezreelmomoh1234@gmail.com)
